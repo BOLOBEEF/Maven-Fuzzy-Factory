@@ -77,12 +77,14 @@ Roughly one step per day:
 
 ## KPIs
 
-- Revenue, COGS and gross margin
+- Revenue, Profit and Profit Margin
 - Order volume and average order value
 - Sessions and session-to-order conversion rate (by traffic source, campaign and device)
-- Repeat-visit rate
+- Repeat-visit rate, Bounce Rate
 - Funnel drop-off and landing page conversion
-- Refund rate and refund amount by product
+- Refund rate and Paid traffic share
+- Buyers and Repeat Buyer rate
+- Multi-item order rate, pages per session
 
 ---
 
