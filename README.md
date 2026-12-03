@@ -16,14 +16,14 @@ This project analyzes the Maven Fuzzy Factory dataset, which represents an onlin
 
 The dataset has six related tables linked by keys such as `order_id`, `website_session_id`, `user_id` and `product_id`:
 
-| Table | Description |
-|---|---|
-| `orders` | One row per order, with item count, total price and cost of goods sold |
-| `order_items` | One row per item in an order, with price, cost and a primary-item flag |
-| `order_item_refunds` | Refunds issued against individual order items |
-| `products` | Product catalog with names and launch dates |
-| `website_sessions` | Website visits with traffic source, campaign, device type and repeat-visit flag |
-| `website_pageviews` | Individual page views within each session, by URL path |
+| Table | Rows | Description |
+|---|---|---|
+| `orders` | 32,313 | One row per order, with item count, total price and cost of goods sold |
+| `order_items` | 40,025 | One row per item in an order, with price, cost and a primary-item flag |
+| `order_item_refunds` | 1,731 | Refunds issued against individual order items |
+| `products` | 4 | Product catalog with names and launch dates |
+| `website_sessions` | 472,871 | Website visits with traffic source, campaign, device type and repeat-visit flag |
+| `website_pageviews` | 1,188,124 | Individual page views within each session, by URL path |
 
 ### Objectives
 
