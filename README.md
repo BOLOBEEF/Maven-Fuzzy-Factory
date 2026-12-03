@@ -1,11 +1,17 @@
 # Maven Fuzzy Factory Data Analysis
 
-> End-to-end analysis of an online retailer's traffic, orders, products and refunds: data cleaning, SQL modeling, and a 4-page Power BI dashboard.
+End-to-end analysis of an online retailer's traffic, orders, products and refunds: data cleaning, SQL modeling, and a 4-page Power BI dashboard.
+
+---
 
 ## Project Name
+
 Maven Fuzzy Factory Data Analysis (Professional Data Analyst Track)
 
+---
+
 ## Project Idea
+
 This project analyzes the Maven Fuzzy Factory dataset, which represents an online retailer's website traffic, orders, products and refunds. Working as a team, we explore the data end to end: cleaning and validating it, modeling it in a database, analyzing performance, and presenting insights that support business decisions.
 
 The dataset has six related tables linked by keys such as `order_id`, `website_session_id`, `user_id` and `product_id`:
@@ -20,13 +26,17 @@ The dataset has six related tables linked by keys such as `order_id`, `website_s
 | `website_pageviews` | Individual page views within each session, by URL path |
 
 ### Objectives
+
 - **Prepare the data:** check quality, handle missing or inconsistent values, confirm table relationships.
 - **Analyze sales:** revenue, COGS, margin, order volume and product performance over time.
 - **Understand traffic and conversion:** compare sources, campaigns and devices; measure session-to-order conversion.
 - **Review refunds:** refund patterns by product and their effect on profitability.
 - **Communicate insights:** clear visuals and business recommendations.
 
+---
+
 ## Team Members
+
 | # | Name |
 |---|---|
 | 1 | Stephano Ashraf (Team Leader) |
@@ -36,7 +46,10 @@ The dataset has six related tables linked by keys such as `order_id`, `website_s
 | 5 | Taha Ahmed |
 | 6 | Peter Ihab |
 
+---
+
 ## Work Plan
+
 Roughly one step per day:
 
 1. Data cleaning and validation
@@ -46,7 +59,10 @@ Roughly one step per day:
 5. Testing
 6. Final check (whole team)
 
+---
+
 ## Roles & Responsibilities
+
 | Team Member | Responsibility |
 |---|---|
 | Peter Ihab | Data cleaning and validation; report styling |
@@ -57,7 +73,10 @@ Roughly one step per day:
 | Eyad Yasser | Power BI page: Funnel & Landing Page Experiments |
 | All team | Final check |
 
+---
+
 ## KPIs
+
 - Revenue, COGS and gross margin
 - Order volume and average order value
 - Sessions and session-to-order conversion rate (by traffic source, campaign and device)
@@ -65,5 +84,22 @@ Roughly one step per day:
 - Funnel drop-off and landing page conversion
 - Refund rate and refund amount by product
 
+---
+
 ## Instructor
+
 Mahmoud Emad
+
+---
+
+## Project Files
+
+All project files are available in this repository:
+https://github.com/BOLOBEEF/Maven-Fuzzy-Factory
+
+| File | Description | Link |
+|---|---|---|
+| `Maven_Fuzzy_Factory.pbix` | Power BI report (4 pages) | [Open](https://github.com/BOLOBEEF/Maven-Fuzzy-Factory/blob/main/Maven_Fuzzy_Factory.pbix) |
+| `maven_fuzzy_factory_data_dictionary.csv` | Data dictionary | [Open](https://github.com/BOLOBEEF/Maven-Fuzzy-Factory/blob/main/maven_fuzzy_factory_data_dictionary.csv) |
+| `Cleaning.ipynb` | Data cleaning and validation notebook | [Open](https://github.com/BOLOBEEF/Maven-Fuzzy-Factory/blob/main/Cleaning.ipynb) |
+| `MavenFuzzyFactory.sql` | SQL import and database modeling script | [Open](https://github.com/BOLOBEEF/Maven-Fuzzy-Factory/blob/main/MavenFuzzyFactory.sql) |
