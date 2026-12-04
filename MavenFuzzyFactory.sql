@@ -159,3 +159,11 @@ select * FROM website_pageviews;
 select * FROM orders;
 select * FROM order_items;
 select * FROM order_item_refunds;
+
+
+SELECT 'orders' AS table_name, COUNT(*) AS row_count FROM orders
+UNION ALL SELECT 'order_items', COUNT(*) FROM order_items
+UNION ALL SELECT 'order_item_refunds', COUNT(*) FROM order_item_refunds
+UNION ALL SELECT 'products', COUNT(*) FROM products
+UNION ALL SELECT 'website_sessions', COUNT(*) FROM website_sessions
+UNION ALL SELECT 'website_pageviews', COUNT(*) FROM website_pageviews;
