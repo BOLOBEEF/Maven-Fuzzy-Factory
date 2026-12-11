@@ -98,6 +98,8 @@ Mahmoud Emad
 
 All project files are available in this repository:
 https://github.com/BOLOBEEF/Maven-Fuzzy-Factory
+Presentation & Project description:
+https://drive.google.com/drive/folders/1hJbXSHNO6e4xxm64pDs9psAlltv7n7ht?usp=sharing
 
 | File | Description | Link |
 |---|---|---|
